@@ -1,12 +1,13 @@
---- 
+---
 microservice: 04-Rapid-Prototyping
 type: overview
 status: active
 tags:
-- '#service/04-Rapid-Prototyping'
+- '#service/04-rapid-prototyping'
 - '#type/overview'
 - '#state/active'
 - '#ai/ignore'
+- '#zone/3-fleet'
 ---
 # 🧠 Labs General & Miscellaneous Details
 

@@ -9,6 +9,9 @@ DATA FLOW:
 1. Re-executes in .venv if available.
 2. Adds src/ to sys.path.
 3. Imports and runs main from archive.
+
+KEY PARAMETERS:
+- app_name: Bootstrap microservice identity ("lab_archive").
 """
 import sys
 from pathlib import Path
